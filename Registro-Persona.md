@@ -4,3 +4,45 @@
 
 ## Descripcion del Proyecto
 El proyecto de registrar personas es una aplicación de escritorio en Python que permite almacenar y gestionar la información de trabajadores en una base de datos. El objetivo principal es crear un registro centralizado de manera confiable, para el control y gestión eficiente del personal en una empresa. 
+
+## Métodos de manejo 
+El código define varios métodos específicos que se ejecutan, como hacer clic en un botón. Estos realizan tareas como cambiar la sección visible de la interfaz, agregar un nuevo empleado, actualizar un empleado existente, buscar un empleado para actualizar o eliminar de la base de datos.
+
+## Estructura del proyecto
+El proyecto está estructurado en diferentes paquetes y clases. A continuación se muestra:
+
+### Clase Empleado
+La clase `Empleado` tiene los siguientes métodos y atributos:
+
+```python
+class Empleado:
+    def __init__(self, nombre, apellido, dni, cuit, categoria, sueldo):
+        # Constructor de la clase Empleado que recibe los atributos del empleado
+        self._nombre = nombre
+        self._apellido = apellido
+        self._dni = dni
+        self._cuit = cuit
+        self._categoria = categoria
+        self._sueldo = sueldo
+```
+- Atributos:
+   - `_nombre`: Almacena el nombre del empleado.
+   - `_apellido`: Almacena el apellido del empleado.
+   - `_ dni`: Almacena el número de DNI del empleado.
+   - `_ cuit`: Almacena el número de CUIT del empleado.
+   - `_ categoria`: Almacena la categoría del empleado.
+   - `_ sueldo`: Almacena el sueldo del empleado.
+
+- Metodos:
+   - `__init__(nombre, apellido, dni, cuit, categoria, sueldo)`: Constructor de la clase Empleado que recibe los atributos del empleado y los asigna a los respectivos atributos de la clase.
+   - `__str__()`: Retorna una representación en forma de cadena del objeto Empleado, mostrando los atributos del empleado.
+   - nombre: Propiedad (getter y setter) para acceder al nombre del empleado.
+   - `validar_nombre(nombre)`: Método estático que valida que el nombre sea una cadena de texto.
+   - apellido: Propiedad (getter y setter) para acceder al apellido del empleado.
+   - `validar_apellido(apellido)`: Método estático que valida que el apellido sea una cadena de texto.
+   - dni: Propiedad (getter y setter) para acceder al número de DNI del empleado.
+   - ` validar_dni(dni)`: Método estático que valida que el DNI sea un número entero.
+   - cuit: Propiedad (getter y setter) para acceder al número de CUIT del empleado.
+   - categoria: Propiedad (getter y setter) para acceder a la categoría del empleado.
+   - sueldo: Propiedad (getter y setter) para acceder al sueldo del empleado.
+   - `validar_sueldo(sueldo)`: Método estático que valida que el sueldo sea un número.
