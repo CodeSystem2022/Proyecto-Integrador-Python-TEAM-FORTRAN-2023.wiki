@@ -46,3 +46,18 @@ class Empleado:
    - categoria: Propiedad (getter y setter) para acceder a la categoría del empleado.
    - sueldo: Propiedad (getter y setter) para acceder al sueldo del empleado.
    - `validar_sueldo(sueldo)`: Método estático que valida que el sueldo sea un número.
+
+### Clase Conexion 
+La clase `Conexion` se utiliza para administrar la conexión a la base de datos utilizando un pool de conexiones.
+
+```python
+class Conexion:
+    _DATABASE = 'root'  # Nombre de la base de datos
+    _USERNAME = 'root'  # Nombre de usuario de la base de datos
+    _PASSWORD = 'root'  # Contraseña de la base de datos
+    _DB_PORT = '5432'  # Puerto de la base de datos
+    _HOST = '127.0.0.1'  # Host de la base de datos
+    _MIN_CON = 1
+    _MAX_CON = 5
+    _pool = None
+```
