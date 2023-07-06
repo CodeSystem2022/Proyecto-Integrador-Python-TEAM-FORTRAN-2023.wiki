@@ -61,3 +61,19 @@ class Conexion:
     _MAX_CON = 5
     _pool = None
 ```
+- Atributos:
+  - `_DATABASE`: Nombre de la base de datos.
+  - `_USERNAME`: Nombre de usuario de la base de datos.
+  - `_PASSWORD`: Contraseña de la base de datos.
+  - `_DB_PORT`: Puerto de la base de datos.
+  - `_HOST`: Host de la base de datos.
+  - `_MIN_CON`: Número mínimo de conexiones en el pool.
+  - `_MAX_CON`: Número máximo de conexiones en el pool.
+  - `_pool`: Pool de conexiones.
+
+- Metodos:
+  - `_obtenerConexion()`: Método de clase que devuelve una conexión del pool de conexiones.
+  - `_obtenerCursor()`: La implementación de este método está pendiente en el código proporcionado.
+  - `_obtenerPool()`: Método de clase que devuelve el pool de conexiones existente o crea uno nuevo si no existe.
+  - `_liberarConexion(conexion)`: Método de clase que libera una conexión y la devuelve al pool.
+  - `_cerrarConexion()`: Método de clase que cierra todas las conexiones en el pool.
