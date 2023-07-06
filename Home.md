@@ -4,4 +4,19 @@
 
 ¡Bienvenido a la Wiki de Team Fortran! Aquí encontrarás documentación detallada sobre nuestro proyecto integrador y las contribuciones de cada miembro del equipo. Explora la información proporcionada para aprender más sobre los proyectos, lenguajes de programación utilizado y metodología de trabajo.
 
-## Proyectos
+## Lenguaje de Programación
+
+- Python
+## Integrantes
+- ⚜️ Calisaya Fernando Daniel
+- ⚜️ Ruiz Paola Del Valle
+- ⚜️ Hidalgo Gabriel
+- ⚜️ Morales Gastón
+- ⚜️ Morales Castro Danisa
+- ⚜️ Peña Matías Nicolas
+- ⚜️ Pereyra Facundo Ezequiel
+- ⚜️ Vizcaino Lucas Ezequiel
+- ⚜️ Vizcaino Gisela Carina
+
+## Proyecto
+
