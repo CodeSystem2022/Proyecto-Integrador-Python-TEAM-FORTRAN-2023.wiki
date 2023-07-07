@@ -11,13 +11,17 @@ El código define varios métodos específicos que se ejecutan, como hacer clic 
 ## Uso de la Aplicación
 Al ejecutar la aplicación, se mostrará una ventana con una interfaz gráfica que permite realizar las siguientes acciones:
 
-### Mostrar empleados: Al hacer clic en el botón "Datos", se muestra una tabla con los empleados existentes en la base de datos.
+### Mostrar empleados 
+Al hacer clic en el botón "Datos", se muestra una tabla con los empleados existentes en la base de datos.
 
-### Registrar empleado: Al hacer clic en el botón "Registrar", se cambia a la sección de registro donde se pueden ingresar los datos de un nuevo empleado y agregarlo a la base de datos al hacer clic en el botón "Agregar".
+### Registrar empleado
+Al hacer clic en el botón "Registrar", se cambia a la sección de registro donde se pueden ingresar los datos de un nuevo empleado y agregarlo a la base de datos al hacer clic en el botón "Agregar".
 
-### Actualizar empleado: Al hacer clic en el botón "Actualizar", se cambia a la sección de actualización donde se puede buscar un empleado por su DNI y actualizar sus datos. Al hacer clic en el botón "Actualizar Tabla", se actualiza la tabla con los nuevos datos del empleado.
+### Actualizar empleado
+Al hacer clic en el botón "Actualizar", se cambia a la sección de actualización donde se puede buscar un empleado por su DNI y actualizar sus datos. Al hacer clic en el botón "Actualizar Tabla", se actualiza la tabla con los nuevos datos del empleado.
 
-### Eliminar empleado: Al hacer clic en el botón "Eliminar", se cambia a la sección de eliminación
+### Eliminar empleado
+Al hacer clic en el botón "Eliminar", se cambia a la sección de eliminación
 
 # Estructura del proyecto
 ## menuOpciones.py
