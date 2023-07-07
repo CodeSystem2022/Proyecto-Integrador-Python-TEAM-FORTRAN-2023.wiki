@@ -27,7 +27,7 @@ El código muestra una aplicación de interfaz gráfica de usuario (GUI) utiliza
 
 Aquí tienes un ejemplo de cómo podría ser la estructura de la wiki para el código que proporcionaste:
 
-## registroPersona.py
+# registroPersona.py
 
 La aplicación de Registro de Personas permite mostrar, registrar, actualizar y eliminar empleados en una base de datos. La interfaz de usuario está diseñada utilizando PyQt6.
 
