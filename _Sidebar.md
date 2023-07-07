@@ -5,6 +5,8 @@
   * [Integrantes del Equipo](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki#integrantes)
 * [Registro de Persona](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona)
   * [Descripción del proyecto](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#descripcion-del-proyecto)
+  * [Métodos de manejo](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#m%C3%A9todos-de-manejo)
+  * [Uso de la Aplicación]()
 * [Estructura del proyecto](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#estructura-del-proyecto)
   * [Login](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#login)
     * [main.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#mainpy)
