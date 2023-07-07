@@ -160,3 +160,34 @@ Dentro de este método, se realiza lo siguiente:
 - Se cierra el cursor.
 - Se libera la conexión devolviéndola al pool utilizando `Conexion.liberarConexion()`.
 
+
+# database
+##La clase `Empleado` representa un objeto que contiene información y funcionalidades relacionadas con un empleado. Tiene atributos como nombre, apellido, DNI, CUIT, categoría y sueldo. Además, proporciona métodos para validar y manipular estos atributos.
+
+## Atributos
+
+- `_nombre`: Nombre del empleado.
+- `_apellido`: Apellido del empleado.
+- `_dni`: Documento Nacional de Identidad (DNI) del empleado.
+- `_cuit`: Clave Única de Identificación Tributaria (CUIT) del empleado.
+- `_categoria`: Categoría o posición del empleado.
+- `_sueldo`: Sueldo del empleado.
+
+## Métodos 
+
+### `__init__(nombre, apellido, dni, cuit, categoria, sueldo)`
+
+El método `__init__` es el constructor de la clase `Empleado`. Recibe los atributos del empleado y los asigna a los correspondientes atributos de la instancia.
+
+### `__str__()`
+
+Este método retorna una representación en forma de cadena del objeto `Empleado`. Devuelve una cadena con el nombre, apellido, DNI, CUIT, categoría y sueldo del empleado.
+
+### Métodos Getter y Setter
+
+La clase `Empleado` implementa métodos getter y setter para cada atributo. Estos métodos permiten acceder y modificar los valores de los atributos de manera controlada.
+
+### Métodos de validación
+
+La clase `Empleado` también proporciona métodos estáticos de validación para cada atributo. Estos métodos verifican si el valor pasado como argumento cumple con ciertas condiciones. Si no se cumple alguna de estas condiciones, se lanza una excepción `ValueError` con un mensaje descriptivo.
+
