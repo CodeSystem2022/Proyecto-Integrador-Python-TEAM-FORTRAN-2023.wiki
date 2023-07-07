@@ -25,4 +25,6 @@
   * [conexion.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#conexionpy)
     * [Atributos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#atributos-2)
     * [Metodos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#m%C3%A9todos-2)
- 
+  * [cursor_del_pool.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#cursor_del_poolpy)
+    * [Atributos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#atributos-3)
+    * [Metodos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#m%C3%A9todos-3) 
