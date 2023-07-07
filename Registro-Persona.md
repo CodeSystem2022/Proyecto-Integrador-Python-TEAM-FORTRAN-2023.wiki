@@ -24,6 +24,22 @@ Al hacer clic en el botón "Actualizar", se cambia a la sección de actualizaci�
 Al hacer clic en el botón "Eliminar", se cambia a la sección de eliminación
 
 # Estructura del proyecto
+## Login
+### main.py
+
+La clase `WelcomeScreen` hereda de `QMainWindow` y `Ui_MainWindow`. Es la clase principal que representa la pantalla de bienvenida de la aplicación. En su constructor `__init__`, carga la interfaz de usuario desde el archivo `login.ui` utilizando el método `setupUi`.
+
+La clase `Gui_access` también hereda de `QMainWindow` y `Ui_MainWindowMsj`. Representa la ventana de acceso después de que el usuario haya iniciado sesión correctamente. Al igual que `WelcomeScreen`, carga la interfaz de usuario desde el archivo `msjIngresoAlMenuGUI.ui`.
+
+### loginGUI.py
+La clase `Ui_MainWindow` es generada automáticamente por el generador de código PyQt5 UI cuando se lee el archivo `.ui`. Contiene el diseño de la interfaz de usuario para la ventana de inicio de sesión.
+
+En ambas clases, se conectan los botones `pushButton` y `pushButton_2` a los métodos correspondientes. Por ejemplo, en `WelcomeScreen`, el botón de inicio de sesión está conectado al método `gui_login`, que valida los datos ingresados y muestra la ventana de acceso si los datos son correctos.
+
+### login.ui
+El archivo `login.ui` contiene la descripción de la interfaz de usuario en formato XML generado por el diseñador de PyQt5. Define los elementos visuales como etiquetas, botones y campos de texto, así como las propiedades de estilo y diseño.
+
+
 ## menuOpciones.py
 
 El código muestra una aplicación de interfaz gráfica de usuario (GUI) utilizando PyQt6. Está compuesto por dos partes: la clase `Ui_iniciar` y la clase `Ui_Form`, que corresponde al archivo "menuOpciones.ui".
@@ -68,18 +84,12 @@ La clase `Iniciar` hereda de `QMainWindow` y se encarga de administrar la interf
 - `buscarEliminarEmpleado()`: Obtiene el DNI ingresado por el usuario en la sección de eliminación, busca al empleado correspondiente en la base de datos y muestra sus datos en una tabla.
 - `botonEliminarEmpleado()`: Obtiene los datos del empleado seleccionado en la tabla de eliminación y crea un objeto `Empleado` para eliminarlo de la base de datos.
 
-# Login
-### main.py
+# Recibo.py
+### Clase `ReciboSueldo`
+Es una ventana de la aplicación que muestra un recibo de sueldo. Hereda de `QWidget` y se encarga de mostrar los datos relacionados con el recibo de sueldo en una interfaz gráfica.
 
-La clase `WelcomeScreen` hereda de `QMainWindow` y `Ui_MainWindow`. Es la clase principal que representa la pantalla de bienvenida de la aplicación. En su constructor `__init__`, carga la interfaz de usuario desde el archivo `login.ui` utilizando el método `setupUi`.
+### Atributos
+En el constructor `__init__`, se configuran los atributos de la ventana, como el título, la geometría y el diseño del layout. Se crean instancias de etiquetas (`QLabel`) para mostrar los diferentes datos del recibo, y se agrega un botón (`QPushButton`) para obtener el recibo.
 
-La clase `Gui_access` también hereda de `QMainWindow` y `Ui_MainWindowMsj`. Representa la ventana de acceso después de que el usuario haya iniciado sesión correctamente. Al igual que `WelcomeScreen`, carga la interfaz de usuario desde el archivo `msjIngresoAlMenuGUI.ui`.
-
-### loginGUI.py
-La clase `Ui_MainWindow` es generada automáticamente por el generador de código PyQt5 UI cuando se lee el archivo `.ui`. Contiene el diseño de la interfaz de usuario para la ventana de inicio de sesión.
-
-En ambas clases, se conectan los botones `pushButton` y `pushButton_2` a los métodos correspondientes. Por ejemplo, en `WelcomeScreen`, el botón de inicio de sesión está conectado al método `gui_login`, que valida los datos ingresados y muestra la ventana de acceso si los datos son correctos.
-
-### login.ui
-El archivo `login.ui` contiene la descripción de la interfaz de usuario en formato XML generado por el diseñador de PyQt5. Define los elementos visuales como etiquetas, botones y campos de texto, así como las propiedades de estilo y diseño.
-
+### Métodos
+El método `obtener_recibo` es el encargado de generar el recibo de sueldo y mostrarlo en la ventana. En este método, se realizan los cálculos correspondientes para determinar los conceptos remunerativos y deducciones del recibo. Luego, se construyen las cadenas de texto con los datos del recibo y se actualizan las etiquetas correspondientes para mostrar los datos generados.
