@@ -23,4 +23,5 @@
 - ⚜️ Vizcaino Lucas Ezequiel
 - ⚜️ Vizcaino Gisela Carina
 
-
+## Dinamica
+La dinámica del grupo se basa en la interacción y la participación activa de todos los miembros. Existen roles y responsabilidades dentro del grupo, y se fomenta la colaboración y el respeto mutuo. Además, se promueve un ambiente de confianza y apoyo donde los miembros pueden compartir ideas, expresar opiniones y resolver conflictos de manera constructiva.
