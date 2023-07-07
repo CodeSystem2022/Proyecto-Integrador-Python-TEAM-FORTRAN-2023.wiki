@@ -93,3 +93,9 @@ En el constructor `__init__`, se configuran los atributos de la ventana, como el
 
 ### Métodos
 El método `obtener_recibo` es el encargado de generar el recibo de sueldo y mostrarlo en la ventana. En este método, se realizan los cálculos correspondientes para determinar los conceptos remunerativos y deducciones del recibo. Luego, se construyen las cadenas de texto con los datos del recibo y se actualizan las etiquetas correspondientes para mostrar los datos generados.
+
+# formulario.py
+La clase `Formulario` hereda de `QMainWindow` y utiliza la interfaz gráfica definida en el archivo `formulario.ui` a través de la clase generada `Ui_MainWindowfrom`. En el constructor `__init__`, se configura la interfaz y se conecta el botón `bt_buscar` con la función `search_data()`.
+
+La función `search_data()` se ejecuta cuando se hace clic en el botón "Buscar". Obtiene el DNI ingresado en el campo de texto `in_dni` y utiliza el `EmpleadoDao` para buscar un empleado con ese DNI. Si se encuentra el empleado, se obtienen sus datos y se crea una instancia de `ReciboSueldo` con esos datos. Luego, se muestra la ventana del recibo de sueldo. Si no se encuentra el empleado, se muestra un mensaje de error utilizando `QMessageBox.warning()`.
+
