@@ -6,5 +6,5 @@
 * [Registro de Persona](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona)
   * [Descripción del proyecto](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#descripcion-del-proyecto)
   * [Estructura del proyecto](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#estructura-del-proyecto)
-    * [menuOpciones.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/menuOpciones.py)
+    * [menuOpciones.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#menuopcionespy)
     * [menuOpcionesGUI.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#menuopcionesguipy)
