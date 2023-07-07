@@ -103,7 +103,7 @@ La función `search_data()` se ejecuta cuando se hace clic en el botón "Buscar"
 
 La clase `Conexion` es una implementación que permite establecer y administrar conexiones a una base de datos PostgreSQL utilizando la biblioteca `psycopg2`. Proporciona métodos para obtener conexiones, cursores y administrar un pool de conexiones.
 
-## Atributos de la clase `Conexion`:
+## Atributos:
 
 - `_DATABASE`: Nombre de la base de datos a la que se desea conectar.
 - `_USERNAME`: Nombre de usuario para autenticarse en la base de datos.
@@ -113,7 +113,7 @@ La clase `Conexion` es una implementación que permite establecer y administrar 
 - `_MAX_CON`: Número máximo de conexiones en el pool.
 - `_pool`: Pool de conexiones que se utilizará para obtener y liberar conexiones.
 
-## Métodos de la clase `Conexion`:
+## Métodos:
 
 ### `obtenerConexion()`
 
