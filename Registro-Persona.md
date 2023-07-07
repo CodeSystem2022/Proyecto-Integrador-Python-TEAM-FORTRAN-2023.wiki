@@ -134,3 +134,29 @@ Este método estático se utiliza para liberar una conexión devolviéndola al p
 ### `cerrarConexion()`
 
 Este método estático se utiliza para cerrar todas las conexiones en el pool y liberar los recursos asociados. Se recomienda llamar a este método al finalizar el programa o cuando ya no se necesite utilizar más conexiones.
+
+# cursor_del_pool.py
+La clase `CursorDelPool` es una implementación que permite utilizar un cursor dentro de un contexto `with` utilizando una conexión obtenida del pool de conexiones de la clase `Conexion`. Proporciona un manejo adecuado de la transacción y la liberación de recursos.
+
+## Atributos
+
+- `_conexion`: Almacena la conexión obtenida del pool.
+- `_cursor`: Almacena el cursor asociado a la conexión.
+
+## Métodos 
+
+### `__enter__()`
+
+Este método es invocado al comienzo del bloque `with` y se encarga de establecer la conexión y el cursor. Dentro de este método, se obtiene una conexión del pool utilizando la clase `Conexion.obtenerConexion()`. Luego, se crea un cursor asociado a esa conexión y se devuelve el cursor para ser utilizado en el bloque `with`.
+
+### `__exit__(tipo_excepcion, valor_excepcion, detalle_excepcion)`
+
+Este método es invocado al finalizar el bloque `with` y se encarga de manejar la finalización de la transacción y la liberación de recursos. Recibe tres parámetros que contienen información sobre alguna excepción que pudo ocurrir dentro del bloque `with`: `tipo_excepcion`, `valor_excepcion` y `detalle_excepcion`.
+
+Dentro de este método, se realiza lo siguiente:
+
+- Si hay una excepción (`valor_excepcion` no es `None`), se realiza un rollback en la conexión para deshacer los cambios realizados en la transacción.
+- Si no hay excepción, se realiza un commit en la conexión para confirmar los cambios realizados en la transacción.
+- Se cierra el cursor.
+- Se libera la conexión devolviéndola al pool utilizando `Conexion.liberarConexion()`.
+
