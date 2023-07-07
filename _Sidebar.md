@@ -18,7 +18,7 @@
     * [Clase `Iniciar`](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#clase-iniciar)
     * [Atributos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#atributos)
     * [Metodos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#m%C3%A9todos)
-  * [Recibo.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#registropersonapy)
+  * [Recibo.py](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#clase-recibosueldo)
     * [Atributos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#atributos-1)
     * [Metodos](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona#m%C3%A9todos-1)
  
