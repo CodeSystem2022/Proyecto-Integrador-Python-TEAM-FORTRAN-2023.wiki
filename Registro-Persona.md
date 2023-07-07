@@ -99,3 +99,38 @@ La clase `Formulario` hereda de `QMainWindow` y utiliza la interfaz gráfica def
 
 La función `search_data()` se ejecuta cuando se hace clic en el botón "Buscar". Obtiene el DNI ingresado en el campo de texto `in_dni` y utiliza el `EmpleadoDao` para buscar un empleado con ese DNI. Si se encuentra el empleado, se obtienen sus datos y se crea una instancia de `ReciboSueldo` con esos datos. Luego, se muestra la ventana del recibo de sueldo. Si no se encuentra el empleado, se muestra un mensaje de error utilizando `QMessageBox.warning()`.
 
+# conexion.py
+
+La clase `Conexion` es una implementación que permite establecer y administrar conexiones a una base de datos PostgreSQL utilizando la biblioteca `psycopg2`. Proporciona métodos para obtener conexiones, cursores y administrar un pool de conexiones.
+
+## Atributos de la clase `Conexion`:
+
+- `_DATABASE`: Nombre de la base de datos a la que se desea conectar.
+- `_USERNAME`: Nombre de usuario para autenticarse en la base de datos.
+- `_PASSWORD`: Contraseña del usuario para autenticarse en la base de datos.
+- `_DB_PORT`: Puerto en el que se encuentra el servidor de la base de datos (por defecto, 5432 para PostgreSQL).
+- `_MIN_CON`: Número mínimo de conexiones en el pool.
+- `_MAX_CON`: Número máximo de conexiones en el pool.
+- `_pool`: Pool de conexiones que se utilizará para obtener y liberar conexiones.
+
+## Métodos de la clase `Conexion`:
+
+### `obtenerConexion()`
+
+Este método estático se utiliza para obtener una conexión del pool. Devuelve una conexión activa que se puede utilizar para interactuar con la base de datos. El método utiliza el pool de conexiones interno y obtiene una conexión disponible.
+
+### `obtenerCursor()`
+
+Este método estático se utiliza para obtener un cursor a partir de una conexión. Un cursor se utiliza para ejecutar consultas y recuperar resultados de la base de datos. Este método aún no está implementado en el código proporcionado y podría ser necesario agregar su implementación.
+
+### `obtenerPool()`
+
+Este método estático se utiliza para obtener el pool de conexiones. Si el pool no existe, crea uno nuevo utilizando los parámetros de conexión configurados en la clase. Utiliza la biblioteca `psycopg2` para crear el pool de conexiones mediante la clase `SimpleConnectionPool`. El método retorna el pool de conexiones creado o existente.
+
+### `liberarConexion(conexion)`
+
+Este método estático se utiliza para liberar una conexión devolviéndola al pool. Recibe como parámetro la conexión que se desea liberar y la devuelve al pool para que pueda ser reutilizada por otras partes del código.
+
+### `cerrarConexion()`
+
+Este método estático se utiliza para cerrar todas las conexiones en el pool y liberar los recursos asociados. Se recomienda llamar a este método al finalizar el programa o cuando ya no se necesite utilizar más conexiones.
