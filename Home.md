@@ -1,13 +1,13 @@
 # La Wiki de Team Fortran
 
-## Descripción
+## 📄Descripción
 
 ¡Bienvenido a la Wiki de Team Fortran! Aquí encontrarás documentación detallada sobre nuestro proyecto integrador y las contribuciones de cada miembro del equipo. Explora la información proporcionada para aprender más sobre los proyectos, lenguajes de programación utilizado y metodología de trabajo.
 
-## Lenguaje de Programación
+## 💻Lenguaje de Programación
 
-- Python
-- Framework
+- 💡Python
+- 💡Framework
 
 ## Proyecto
 - [Registro Persona](https://github.com/CodeSystem2022/Proyecto-Integrador-Python-TEAM-FORTRAN-2023/wiki/Registro-Persona)
