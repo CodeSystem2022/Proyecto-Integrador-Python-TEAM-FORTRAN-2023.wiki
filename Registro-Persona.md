@@ -13,14 +13,14 @@ El código define varios métodos específicos que se ejecutan, como hacer clic 
 
 El código muestra una aplicación de interfaz gráfica de usuario (GUI) utilizando PyQt6. Está compuesto por dos partes: la clase `Ui_iniciar` y la clase `Ui_Form`, que corresponde al archivo "menuOpciones.ui".
 
-***Clase `Ui_iniciar`**
+### Clase `Ui_iniciar`**
 - La clase `Ui_iniciar` hereda de `QWidget` y representa la interfaz gráfica principal de la aplicación.
 - En el método `__init__`, se inicializa la interfaz llamando al método `setupUi` de la clase `Ui_Form` para configurar los elementos de la interfaz definidos en el archivo "menuOpciones.ui".
 - Se conectan los botones de la interfaz a sus respectivas funciones utilizando el método `connect`.
 - Los métodos `abrir_registro`, `registrar`, `categoria`, `estadistica` y `salir` definen las acciones que se ejecutan al hacer clic en los botones correspondientes.
 - Finalmente, se crea una instancia de `QApplication`, se crea una instancia de `Ui_iniciar` y se ejecuta la aplicación.
 ## menuOpcionesGUI.py
-***Clase `Ui_Form`**
+### Clase `Ui_Form`**
 - La clase `Ui_Form` define la interfaz gráfica de usuario utilizando el código generado por el generador de código PyQt6 UI para el archivo "menuOpciones.ui".
 - En el método `setupUi`, se configuran los elementos de la interfaz, como el tamaño del formulario, la imagen de fondo, los botones y las etiquetas.
 - El método `retranslateUi` se utiliza para establecer los textos de los elementos de la interfaz en el idioma correcto.
@@ -53,5 +53,18 @@ La clase `Iniciar` hereda de `QMainWindow` y se encarga de administrar la interf
 - `buscarEliminarEmpleado()`: Obtiene el DNI ingresado por el usuario en la sección de eliminación, busca al empleado correspondiente en la base de datos y muestra sus datos en una tabla.
 - `botonEliminarEmpleado()`: Obtiene los datos del empleado seleccionado en la tabla de eliminación y crea un objeto `Empleado` para eliminarlo de la base de datos.
 
+# Login
+### main.py
 
+La clase `WelcomeScreen` hereda de `QMainWindow` y `Ui_MainWindow`. Es la clase principal que representa la pantalla de bienvenida de la aplicación. En su constructor `__init__`, carga la interfaz de usuario desde el archivo `login.ui` utilizando el método `setupUi`.
+
+La clase `Gui_access` también hereda de `QMainWindow` y `Ui_MainWindowMsj`. Representa la ventana de acceso después de que el usuario haya iniciado sesión correctamente. Al igual que `WelcomeScreen`, carga la interfaz de usuario desde el archivo `msjIngresoAlMenuGUI.ui`.
+
+### loginGUI.py
+La clase `Ui_MainWindow` es generada automáticamente por el generador de código PyQt5 UI cuando se lee el archivo `.ui`. Contiene el diseño de la interfaz de usuario para la ventana de inicio de sesión.
+
+En ambas clases, se conectan los botones `pushButton` y `pushButton_2` a los métodos correspondientes. Por ejemplo, en `WelcomeScreen`, el botón de inicio de sesión está conectado al método `gui_login`, que valida los datos ingresados y muestra la ventana de acceso si los datos son correctos.
+
+### login.ui
+El archivo `login.ui` contiene la descripción de la interfaz de usuario en formato XML generado por el diseñador de PyQt5. Define los elementos visuales como etiquetas, botones y campos de texto, así como las propiedades de estilo y diseño.
 
