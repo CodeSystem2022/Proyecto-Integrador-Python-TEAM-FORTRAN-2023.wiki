@@ -162,7 +162,8 @@ Dentro de este método, se realiza lo siguiente:
 
 
 # database
-## La clase `Empleado` representa un objeto que contiene información y funcionalidades relacionadas con un empleado. Tiene atributos como nombre, apellido, DNI, CUIT, categoría y sueldo. Además, proporciona métodos para validar y manipular estos atributos.
+## La clase `Empleado` 
+Representa un objeto que contiene información y funcionalidades relacionadas con un empleado. Tiene atributos como nombre, apellido, DNI, CUIT, categoría y sueldo. Además, proporciona métodos para validar y manipular estos atributos.
 
 ## Atributos
 
