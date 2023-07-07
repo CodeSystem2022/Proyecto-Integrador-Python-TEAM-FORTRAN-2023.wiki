@@ -25,5 +25,33 @@ El código muestra una aplicación de interfaz gráfica de usuario (GUI) utiliza
 - En el método `setupUi`, se configuran los elementos de la interfaz, como el tamaño del formulario, la imagen de fondo, los botones y las etiquetas.
 - El método `retranslateUi` se utiliza para establecer los textos de los elementos de la interfaz en el idioma correcto.
 
-En resumen, el código muestra una interfaz gráfica de usuario con varios botones y etiquetas que permiten al usuario realizar diferentes acciones, como registrar personal, ver estadísticas y salir de la aplicación.
+Aquí tienes un ejemplo de cómo podría ser la estructura de la wiki para el código que proporcionaste:
+
+## Aplicación de Registro de Personas
+
+La aplicación de Registro de Personas permite mostrar, registrar, actualizar y eliminar empleados en una base de datos. La interfaz de usuario está diseñada utilizando PyQt6.
+
+### Clase `Iniciar`
+
+La clase `Iniciar` hereda de `QMainWindow` y se encarga de administrar la interfaz de usuario y las interacciones del usuario con los diferentes componentes.
+
+### Atributos
+
+- `ventana`: Almacena la instancia actual de la ventana principal.
+
+### Métodos
+
+- `__init__()`: Constructor de la clase `Iniciar` que configura la interfaz de usuario y establece las conexiones de los eventos de los botones.
+- `seccionMostrarBaseDatos()`: Cambia la página actual de la interfaz a la sección de mostrar la base de datos.
+- `seccionRegistrar()`: Cambia la página actual de la interfaz a la sección de registro.
+- `seccionActualizar()`: Cambia la página actual de la interfaz a la sección de actualización.
+- `seccionEliminar()`: Cambia la página actual de la interfaz a la sección de eliminación.
+- `seccionMenu()`: Cierra la ventana actual y muestra el menú principal.
+- `agregarEmpleado()`: Obtiene los datos ingresados por el usuario en la sección de registro y crea un objeto `Empleado` para agregarlo a la base de datos.
+- `actualizarEmpleado()`: Obtiene los datos ingresados por el usuario en la sección de actualización y crea un objeto `Empleado` para actualizar los datos en la base de datos.
+- `buscarActualizarEmpleado()`: Obtiene el DNI ingresado por el usuario en la sección de actualización, busca al empleado correspondiente en la base de datos y muestra sus datos en los campos correspondientes.
+- `buscarEliminarEmpleado()`: Obtiene el DNI ingresado por el usuario en la sección de eliminación, busca al empleado correspondiente en la base de datos y muestra sus datos en una tabla.
+- `botonEliminarEmpleado()`: Obtiene los datos del empleado seleccionado en la tabla de eliminación y crea un objeto `Empleado` para eliminarlo de la base de datos.
+
+
 
